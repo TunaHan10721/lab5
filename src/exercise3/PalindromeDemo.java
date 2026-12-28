@@ -4,7 +4,7 @@ package exercise3;
  * PalindromeDemo.java
  *
  * Your Name:        İbrahim Tunahan Çakmak
- * Your Student ID:  220446033
+ * Your Student ID:  240446033
  * Your Date:        26.12.2026
  */
 import java.util.Scanner;
